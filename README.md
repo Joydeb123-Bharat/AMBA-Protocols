@@ -72,3 +72,7 @@ A 256-word AHB-Lite slave memory endpoint with a protocol-compliant 2-cycle erro
 | Simulator | Vivado XSim 2025.2 |
 | Methodology | Class-based SV, UVM-mirrored (no UVM dependency) |
 | Protocol references | ARM IHI0022E (AXI), ARM IHI0024 (APB), ARM IHI0033 (AHB-Lite) |
+
+
+
+<img width="2816" height="1536" alt="AMBA Protocol Image" src="https://github.com/user-attachments/assets/b05d4702-5e86-4f1c-8d5e-30f13c4217cb" />
